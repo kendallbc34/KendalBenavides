@@ -1,6 +1,8 @@
-# Hi 👋 I'm Kendall Benavides
+# Hi, I'm Kendall Benavides 👋
 
-Computer Science student from Costa Rica interested in software development and IT support.
+💻 Computer Science graduate  
+🔧 IT Support & Software Development  
+📍 Costa Rica
 
 ## Technologies
 - Java
@@ -11,14 +13,12 @@ Computer Science student from Costa Rica interested in software development and 
 - Firebase
 
 ## Projects
-- Daycare Management System (Java)
-- User CRUD System (Java + MySQL)
-- Mobile Profile App (React Native + Firebase)
+- Daycare Management System
+- Java CRUD System
 
-## Currently Learning
-- Advanced Java
-- React Native
-- Databases
+## Interests
+- Software Development
+- IT Support
+- Networking
 
-## Contact
-Email: kendal.benavides24@gmail.com
+Contact: kendal.benavides24@gmail.com
